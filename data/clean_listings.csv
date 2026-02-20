@@ -1,0 +1,485 @@
+Location,Property Type,Bedrooms,Bathrooms,Size,Amenities,Price (KES),Listing Date,price_per_sqft,amenity_score,month
+Muthaiga,Townhouse,4,4,3717,Security,100000000,2025-06-24,26903.41673392521,1,6
+Ngong Road,Townhouse,3,4,2523,"Parking, Gym",67001215,2025-12-06,26556.169242964723,2,12
+Kilimani,Townhouse,4,2,3730,"En-suite Bathroom, Parking, Balcony",52798851,2026-01-11,14155.187935656837,3,1
+Upper Hill,House,4,1,2907,"Garden, Borehole, Servant Quarter",60334877,2024-10-13,20755.03164774682,3,10
+Kilimani,Bungalow,2,4,1836,Servant Quarter,15604680,2025-08-21,8499.281045751633,1,8
+Upper Hill,Bungalow,2,4,1849,"Parking, Security",5153534,2024-05-27,2787.200648999459,2,5
+Kilimani,House,3,2,2831,"Gym, Parking",54208983,2025-03-21,19148.351465913103,2,3
+Westlands,House,4,4,2586,"En-suite Bathroom, Borehole, Pool",46713527,2025-01-11,18064.00889404486,3,1
+Upper Hill,House,5,3,4394,"Parking, Gym",100000000,2025-09-09,22758.30678197542,2,9
+Gigiri,Townhouse,5,3,2473,Servant Quarter,71102835,2024-11-10,28751.651839870603,1,11
+Gigiri,Maisonette,4,2,966,"Borehole, Balcony",28145953,2025-02-14,29136.597308488614,2,2
+Karen,Maisonette,4,4,1400,Fitted Kitchen,12501156,2025-01-28,8929.397142857142,1,1
+Muthaiga,Apartment,5,2,529,Servant Quarter,31470605,2025-08-22,59490.746691871456,1,8
+Gigiri,Apartment,5,2,2812,"Fitted Kitchen, Servant Quarter, Garden",100000000,2025-11-10,35561.87766714083,3,11
+Kileleshwa,Townhouse,4,4,3964,"Gym, Garden",100000000,2024-05-25,25227.04339051463,2,5
+Runda,House,2,4,850,Pool,5000000,2024-12-03,5882.35294117647,1,12
+Westlands,Bungalow,5,2,1028,Servant Quarter,69845364,2025-01-25,67942.96108949416,1,1
+Karen,Bungalow,4,4,2551,"Servant Quarter, Parking",88057119,2025-01-07,34518.66679733438,2,1
+Upper Hill,House,2,1,1338,En-suite Bathroom,11327324,2024-10-16,8465.862481315397,1,10
+Kileleshwa,Townhouse,5,4,1472,Garden,70015192,2025-05-19,47564.66847826087,1,5
+Kilimani,Townhouse,3,3,2087,"Pool, Borehole",63241535,2025-01-08,30302.60421657882,2,1
+Muthaiga,Bungalow,5,3,2927,"Pool, Balcony, Servant Quarter",79119112,2025-02-17,27030.786470789204,3,2
+Upper Hill,Townhouse,3,4,817,Servant Quarter,8843150,2024-08-02,10823.929008567931,1,8
+Upper Hill,House,2,1,4478,"En-suite Bathroom, Garden",66296203,2024-05-05,14804.86891469406,2,5
+Lavington,House,5,2,1976,Pool,61917664,2024-03-17,31334.85020242915,1,3
+Kileleshwa,Bungalow,2,3,2087,"Fitted Kitchen, Parking",8411489,2025-11-21,4030.421178725443,2,11
+Kileleshwa,Bungalow,5,3,1359,Pool,30111994,2024-05-30,22157.464311994114,1,5
+Upper Hill,Bungalow,2,2,4622,"Servant Quarter, Parking, Borehole",78312410,2024-07-15,16943.403288619644,3,7
+Kileleshwa,House,2,2,2495,Borehole,45493346,2025-12-04,18233.806012024048,1,12
+Kileleshwa,Apartment,4,2,1082,"Security, En-suite Bathroom",17437245,2025-05-10,16115.753234750462,2,5
+Gigiri,Maisonette,4,1,2690,En-suite Bathroom,93538753,2024-04-07,34772.77063197026,1,4
+Ngong Road,Bungalow,5,3,4498,"Borehole, Pool",63276283,2024-05-26,14067.64851044909,2,5
+Upper Hill,House,4,2,4819,"Fitted Kitchen, En-suite Bathroom, Borehole",100000000,2025-04-22,20751.193193608633,3,4
+Kilimani,Bungalow,1,2,2205,"En-suite Bathroom, Fitted Kitchen, Balcony",5000000,2025-07-31,2267.573696145125,3,7
+Westlands,Apartment,1,2,4796,"Pool, En-suite Bathroom, Security",12583386,2025-07-09,2623.7251876563805,3,7
+Lavington,Maisonette,1,4,1877,Gym,17400822,2026-01-04,9270.549813532232,1,1
+Gigiri,House,1,4,2894,"Parking, Servant Quarter, Gym",11813536,2025-05-06,4082.0787836903937,3,5
+Ngong Road,Maisonette,1,2,4588,Balcony,51497207,2024-08-15,11224.325850043591,1,8
+Runda,House,1,4,2237,"Borehole, En-suite Bathroom, Fitted Kitchen",17993166,2024-06-21,8043.435851586947,3,6
+Upper Hill,Maisonette,4,2,4143,"Parking, Servant Quarter",100000000,2025-10-02,24137.098720733768,2,10
+Muthaiga,Townhouse,4,4,2751,"Gym, Fitted Kitchen",44059251,2025-04-06,16015.721919302072,2,4
+Westlands,House,1,2,2373,"Garden, En-suite Bathroom, Security",10598253,2024-03-23,4466.183312262959,3,3
+Karen,Townhouse,2,2,4640,Servant Quarter,58385734,2025-11-06,12583.132327586207,1,11
+Gigiri,Maisonette,2,4,1316,"Gym, Garden, Servant Quarter",7315004,2024-09-01,5558.51367781155,3,9
+Muthaiga,House,2,1,3256,"Gym, Pool",56943141,2024-11-08,17488.679668304667,2,11
+Kileleshwa,Apartment,5,3,900,Parking,29178694,2025-01-29,32420.77111111111,1,1
+Lavington,Townhouse,3,1,3079,"Parking, Balcony, Pool",62535784,2025-03-18,20310.420266320234,3,3
+Gigiri,Bungalow,1,3,3635,En-suite Bathroom,5000000,2024-08-09,1375.515818431912,1,8
+Upper Hill,Bungalow,5,4,2812,"Borehole, Garden",60856428,2025-01-29,21641.688477951637,2,1
+Upper Hill,Maisonette,1,1,2726,Borehole,25747803,2024-06-08,9445.26889214967,1,6
+Muthaiga,Bungalow,2,4,1981,"Gym, Security",41231606,2024-06-22,20813.531549722364,2,6
+Westlands,House,1,3,4217,Gym,41182993,2024-11-28,9765.945695992412,1,11
+Ngong Road,Maisonette,1,2,3993,Security,6042020,2024-05-08,1513.153017781117,1,5
+Karen,Bungalow,2,3,2667,"Security, En-suite Bathroom",27480472,2025-01-13,10303.889013873266,2,1
+Muthaiga,House,5,3,1253,Gym,5645906,2025-01-18,4505.91061452514,1,1
+Lavington,Apartment,5,2,1290,Pool,35299562,2025-01-05,27364.0015503876,1,1
+Ngong Road,Townhouse,1,3,2388,Gym,9791449,2025-04-05,4100.271775544388,1,4
+Kileleshwa,Townhouse,1,1,2205,"Security, Fitted Kitchen",9570566,2025-12-26,4340.392743764172,2,12
+Karen,Townhouse,3,2,3942,"Servant Quarter, Parking, Security",79848790,2025-06-28,20255.908168442416,3,6
+Lavington,Bungalow,5,4,2954,"Parking, Security, Garden",100000000,2024-10-01,33852.40352064997,3,10
+Kileleshwa,Apartment,3,3,2069,"Security, Borehole, Gym",27501199,2025-10-11,13292.024649589173,3,10
+Runda,Townhouse,5,4,1721,"Balcony, Borehole",66865669,2024-05-14,38852.8001162115,2,5
+Karen,Bungalow,5,1,2469,"En-suite Bathroom, Balcony, Security",66852692,2025-07-16,27076.82948562171,3,7
+Ngong Road,Bungalow,5,2,4925,Balcony,66435828,2024-04-05,13489.508223350254,1,4
+Westlands,Townhouse,2,1,2104,"Servant Quarter, Garden, En-suite Bathroom",52561054,2024-04-25,24981.489543726235,3,4
+Muthaiga,House,1,3,4210,En-suite Bathroom,44672825,2025-02-07,10611.122327790974,1,2
+Lavington,House,5,3,861,"Pool, Gym, Garden",5000000,2024-04-16,5807.200929152149,3,4
+Karen,Maisonette,5,4,3880,Balcony,18192298,2024-07-16,4688.736597938145,1,7
+Kileleshwa,House,2,3,4538,Servant Quarter,52761343,2024-05-08,11626.563023358307,1,5
+Karen,Bungalow,2,1,869,"Fitted Kitchen, Security, Borehole",8546021,2025-07-31,9834.316455696202,3,7
+Gigiri,Maisonette,2,4,3246,"Pool, En-suite Bathroom, Gym",45763689,2025-01-23,14098.487060998152,3,1
+Upper Hill,Apartment,1,2,1372,Fitted Kitchen,7647643,2025-04-17,5574.083819241982,1,4
+Westlands,Bungalow,3,3,2297,Servant Quarter,38338905,2025-09-17,16690.859817152806,1,9
+Gigiri,Apartment,1,3,612,Garden,5140566,2025-08-11,8399.617647058823,1,8
+Karen,Bungalow,2,3,3521,Pool,5000000,2025-08-17,1420.0511218403863,1,8
+Gigiri,Bungalow,2,2,3644,"Parking, Pool",38390904,2025-08-02,10535.374313940725,2,8
+Karen,Townhouse,2,4,4462,"Gym, En-suite Bathroom, Parking",35577507,2025-02-18,7973.443971313312,3,2
+Gigiri,House,4,4,3346,"En-suite Bathroom, Security, Pool",51275274,2024-03-31,15324.349671249252,3,3
+Kilimani,Townhouse,3,2,3481,"Fitted Kitchen, Balcony",37291787,2025-11-11,10712.952312553864,2,11
+Kilimani,Maisonette,1,3,588,"Security, En-suite Bathroom, Garden",5000000,2025-06-09,8503.401360544218,3,6
+Runda,Townhouse,1,3,2901,En-suite Bathroom,16503655,2025-02-16,5688.953809031368,1,2
+Westlands,Bungalow,1,1,1350,"Pool, Servant Quarter",6638589,2025-09-28,4917.473333333333,2,9
+Kilimani,Apartment,1,3,4024,"Gym, Parking",20964287,2025-10-23,5209.812872763419,2,10
+Muthaiga,Townhouse,5,4,4783,"En-suite Bathroom, Servant Quarter",100000000,2024-12-21,20907.380305247752,2,12
+Kilimani,House,1,3,2477,Garden,9621176,2025-03-15,3884.2050867985467,1,3
+Runda,Townhouse,5,3,1286,"Servant Quarter, Garden, Parking",12528504,2025-04-23,9742.227060653187,3,4
+Gigiri,Maisonette,3,2,4970,Gym,77582644,2025-05-23,15610.189939637827,1,5
+Runda,Maisonette,3,2,4502,Fitted Kitchen,100000000,2025-01-21,22212.35006663705,1,1
+Kileleshwa,Apartment,4,3,646,"Gym, Garden, Pool",29720807,2024-03-07,46007.44117647059,3,3
+Kileleshwa,Maisonette,2,3,1280,"Security, En-suite Bathroom",28365528,2024-12-07,22160.56875,2,12
+Gigiri,Maisonette,4,3,4509,"Security, Parking, Balcony",100000000,2025-12-04,22177.866489243734,3,12
+Upper Hill,Maisonette,3,3,4961,"Pool, Gym, Servant Quarter",82398599,2025-04-01,16609.272122555936,3,4
+Karen,Townhouse,5,3,2411,"Security, Parking",43653246,2025-04-11,18105.867274989632,2,4
+Lavington,Townhouse,5,2,3034,"Borehole, Parking",100000000,2025-07-14,32959.78905735003,2,7
+Kilimani,Maisonette,1,3,910,"Borehole, Security",10738728,2024-12-18,11800.8,2,12
+Kilimani,Townhouse,1,2,2079,"Pool, Gym, Balcony",13155526,2024-03-18,6327.814333814334,3,3
+Karen,House,1,2,3755,"Servant Quarter, Gym, Parking",35848577,2025-12-18,9546.891344873502,3,12
+Gigiri,House,2,1,4725,"Fitted Kitchen, Parking",23398592,2026-02-07,4952.082962962963,2,2
+Kileleshwa,House,2,3,868,Pool,20468176,2024-08-13,23580.84792626728,1,8
+Muthaiga,Bungalow,4,1,1095,Fitted Kitchen,16171532,2026-01-04,14768.522374429223,1,1
+Ngong Road,House,1,4,2577,"Parking, Security",7869121,2025-11-16,3053.5975941016686,2,11
+Runda,House,5,4,3610,Garden,52740254,2026-01-15,14609.48864265928,1,1
+Gigiri,Bungalow,1,4,1374,"En-suite Bathroom, Garden, Borehole",5000000,2025-08-06,3639.0101892285297,3,8
+Muthaiga,Bungalow,2,4,2483,En-suite Bathroom,12875708,2024-10-11,5185.544905356423,1,10
+Upper Hill,House,4,1,2532,"Servant Quarter, Pool, Borehole",46736120,2025-08-11,18458.183254344392,3,8
+Gigiri,Maisonette,2,4,2773,"Pool, Borehole, Garden",68707544,2025-12-14,24777.33285250631,3,12
+Karen,Maisonette,2,2,4476,"Servant Quarter, Balcony",60855324,2025-05-08,13595.916890080429,2,5
+Westlands,House,5,1,3959,"Gym, Fitted Kitchen, Security",21399269,2025-11-07,5405.2207628188935,3,11
+Lavington,Bungalow,4,3,2094,"Security, Balcony",70193950,2024-04-23,33521.466093600764,2,4
+Kileleshwa,Townhouse,4,1,991,"Fitted Kitchen, Servant Quarter",38632409,2026-02-05,38983.25832492432,2,2
+Kileleshwa,House,1,2,3536,"Security, Fitted Kitchen, Gym",12393167,2024-10-29,3504.8549208144796,3,10
+Runda,Bungalow,4,1,2948,Security,74911243,2024-06-24,25410.869402985074,1,6
+Upper Hill,House,3,2,1306,Garden,43850607,2024-04-14,33576.26875957121,1,4
+Upper Hill,Bungalow,2,4,3636,Garden,15616770,2024-11-24,4295.041254125413,1,11
+Muthaiga,Townhouse,2,4,782,Balcony,7382799,2024-11-23,9440.919437340153,1,11
+Ngong Road,House,2,2,1689,En-suite Bathroom,16625692,2024-05-14,9843.512137359385,1,5
+Karen,Townhouse,5,4,4507,"Security, Borehole",100000000,2025-02-28,22187.70800976259,2,2
+Lavington,Bungalow,4,1,2834,"En-suite Bathroom, Gym",38975455,2025-09-04,13752.80698659139,2,9
+Lavington,Apartment,5,2,3235,"Garden, Pool",100000000,2025-04-23,30911.901081916538,2,4
+Kileleshwa,Townhouse,1,1,3671,Security,26997335,2024-10-21,7354.218196676655,1,10
+Karen,Townhouse,4,4,4038,"Pool, Security",84333644,2026-01-01,20885.003467062903,2,1
+Gigiri,House,5,4,2332,"Borehole, Garden, Servant Quarter",100000000,2024-04-09,42881.64665523156,3,4
+Karen,Townhouse,1,4,1917,Garden,5000000,2024-03-15,2608.242044861763,1,3
+Muthaiga,Apartment,4,2,2983,Borehole,13686825,2025-07-06,4588.275226282266,1,7
+Runda,House,4,1,2662,"Servant Quarter, Garden, En-suite Bathroom",100000000,2025-03-23,37565.740045078885,3,3
+Gigiri,Townhouse,1,1,4499,Balcony,55808005,2024-11-23,12404.535452322738,1,11
+Karen,Bungalow,3,2,4210,"Parking, Pool",96891042,2025-05-05,23014.499287410927,2,5
+Lavington,Bungalow,2,4,4912,"Fitted Kitchen, Balcony, Garden",50998682,2025-02-16,10382.467833876222,3,2
+Kilimani,Townhouse,4,2,2223,"Borehole, Balcony",80106127,2025-11-07,36035.14484930274,2,11
+Kileleshwa,House,3,3,820,"Servant Quarter, Fitted Kitchen, Pool",24593339,2025-09-25,29991.876829268294,3,9
+Runda,Apartment,4,1,3953,Balcony,19734609,2025-01-27,4992.311915001264,1,1
+Lavington,Maisonette,1,1,1502,"Garden, Balcony, Fitted Kitchen",5000000,2024-02-29,3328.894806924101,3,2
+Gigiri,House,5,2,3576,En-suite Bathroom,77847856,2025-08-02,21769.534675615214,1,8
+Karen,Apartment,4,2,4869,"Fitted Kitchen, Pool",100000000,2026-01-06,20538.09817210926,2,1
+Upper Hill,Maisonette,3,1,4856,Garden,15063331,2024-04-02,3102.0039126853376,1,4
+Westlands,Apartment,3,2,1087,"Pool, Fitted Kitchen",19903576,2025-03-15,18310.55749770009,2,3
+Karen,Townhouse,2,3,855,"Fitted Kitchen, Gym, Balcony",6964965,2024-03-28,8146.1578947368425,3,3
+Upper Hill,Maisonette,3,4,1141,"Security, Pool",18504173,2024-06-25,16217.50482033304,2,6
+Karen,Maisonette,5,3,2660,"Servant Quarter, En-suite Bathroom",56133473,2024-06-04,21102.80939849624,2,6
+Lavington,Maisonette,1,2,4724,"Gym, Garden, Balcony",38922151,2025-04-14,8239.236028789162,3,4
+Kilimani,Townhouse,2,3,3108,"Fitted Kitchen, Pool",19193411,2026-02-20,6175.486164736165,2,2
+Kilimani,Townhouse,3,2,4118,Gym,100000000,2025-02-24,24283.632831471587,1,2
+Runda,Maisonette,3,2,3003,"Pool, En-suite Bathroom, Gym",75586777,2025-07-06,25170.421911421912,3,7
+Westlands,Bungalow,5,1,2072,"Parking, Pool",48557028,2024-04-14,23434.85907335907,2,4
+Karen,Apartment,4,1,2880,"Servant Quarter, Gym, Borehole",100000000,2025-04-18,34722.22222222222,3,4
+Kileleshwa,Townhouse,4,2,2664,Borehole,44657909,2024-06-23,16763.479354354353,1,6
+Lavington,Townhouse,2,3,2354,"Gym, Borehole",52538407,2024-04-05,22318.779524214104,2,4
+Muthaiga,House,2,1,2108,"Servant Quarter, Security, En-suite Bathroom",21433410,2025-12-28,10167.651802656546,3,12
+Kileleshwa,Bungalow,5,3,1460,Gym,65225023,2024-03-04,44674.673287671234,1,3
+Kileleshwa,Townhouse,1,2,3304,"Borehole, Pool, En-suite Bathroom",39978502,2025-06-24,12100.030871670702,3,6
+Upper Hill,House,4,1,2849,"Pool, Parking",52745390,2024-07-13,18513.650403650405,2,7
+Lavington,Bungalow,4,1,3074,"En-suite Bathroom, Servant Quarter, Gym",55922605,2025-10-19,18192.129147690306,3,10
+Lavington,Townhouse,5,4,2364,Security,78393344,2025-04-14,33161.3130287648,1,4
+Westlands,House,5,1,2588,Servant Quarter,24685247,2025-06-15,9538.348918083462,1,6
+Gigiri,House,3,2,2545,"Balcony, Gym",94914785,2024-12-24,37294.61100196464,2,12
+Westlands,Apartment,1,4,3760,"Balcony, Servant Quarter",29937594,2024-07-11,7962.126063829787,2,7
+Lavington,Townhouse,3,1,1936,"Balcony, Servant Quarter",69195599,2025-03-18,35741.52840909091,2,3
+Kilimani,Townhouse,5,4,772,"Balcony, Borehole, Gym",33912292,2025-12-02,43927.83937823834,3,12
+Gigiri,Bungalow,4,4,728,"Fitted Kitchen, Garden, En-suite Bathroom",21830778,2025-07-12,29987.332417582416,3,7
+Gigiri,Townhouse,3,2,3559,Garden,36942464,2024-11-30,10380.012363023321,1,11
+Runda,Townhouse,5,2,3177,"Borehole, En-suite Bathroom, Servant Quarter",53583652,2025-09-13,16866.116462071135,3,9
+Gigiri,House,5,2,1260,"Fitted Kitchen, Gym",34020571,2025-01-24,27000.453174603175,2,1
+Runda,Apartment,4,3,2844,Parking,9026728,2025-07-11,3173.9549929676514,1,7
+Lavington,Bungalow,3,3,1264,"Parking, Security",20328042,2025-12-27,16082.31170886076,2,12
+Gigiri,Apartment,4,3,1250,"Balcony, Servant Quarter, Parking",30107753,2024-12-26,24086.2024,3,12
+Karen,Apartment,5,4,964,"En-suite Bathroom, Garden",53977305,2024-04-07,55993.05497925311,2,4
+Ngong Road,Bungalow,1,4,3641,"En-suite Bathroom, Parking",28623999,2024-06-29,7861.57621532546,2,6
+Gigiri,Maisonette,4,2,2227,"Borehole, Pool",30898028,2026-01-05,13874.282891782666,2,1
+Gigiri,House,1,1,654,"Borehole, Pool",5000000,2025-05-19,7645.25993883792,2,5
+Runda,Maisonette,3,4,4419,"Borehole, Balcony",100000000,2025-06-11,22629.554197782305,2,6
+Upper Hill,Bungalow,4,4,3845,"Pool, Parking, En-suite Bathroom",100000000,2025-08-28,26007.802340702212,3,8
+Runda,Bungalow,1,2,2796,Fitted Kitchen,5000000,2025-11-06,1788.26895565093,1,11
+Kileleshwa,House,2,2,3380,"Gym, Fitted Kitchen",34923875,2025-02-23,10332.507396449704,2,2
+Westlands,Bungalow,3,3,2550,"Garden, Borehole",65954643,2025-06-23,25864.56588235294,2,6
+Ngong Road,Apartment,1,1,3487,Garden,8304113,2025-11-21,2381.44909664468,1,11
+Upper Hill,Apartment,3,4,4193,"Servant Quarter, Gym, En-suite Bathroom",9946954,2024-03-03,2372.276174576675,3,3
+Lavington,Maisonette,2,1,4573,"Borehole, En-suite Bathroom, Garden",5721546,2024-09-25,1251.1581019024711,3,9
+Upper Hill,Townhouse,3,3,3333,Parking,22330456,2026-02-09,6699.806780678068,1,2
+Westlands,Bungalow,4,3,2504,Security,75544610,2025-11-08,30169.572683706072,1,11
+Runda,Townhouse,2,3,3444,"Garden, En-suite Bathroom, Fitted Kitchen",85885041,2024-12-25,24937.58449477352,3,12
+Lavington,Maisonette,2,4,3613,"Parking, Gym",72847131,2024-09-14,20162.50512039856,2,9
+Lavington,House,4,4,1414,Borehole,17368100,2025-10-21,12282.956152758134,1,10
+Westlands,Apartment,5,3,2852,Borehole,100000000,2025-03-25,35063.11360448808,1,3
+Kileleshwa,Apartment,1,4,1423,"Security, Garden",9414114,2024-08-15,6615.680955727336,2,8
+Kileleshwa,House,2,1,4622,"Parking, Gym, Balcony",65543974,2025-09-07,14180.868455214193,3,9
+Kileleshwa,Apartment,1,4,2271,"Fitted Kitchen, Pool",30098323,2025-11-24,13253.334654337297,2,11
+Ngong Road,Bungalow,2,3,3434,Security,41756574,2025-01-19,12159.747815958066,1,1
+Kilimani,Townhouse,4,1,3870,Servant Quarter,44432019,2024-07-30,11481.141860465117,1,7
+Lavington,House,2,3,3156,"Garden, Security",81689785,2025-09-25,25883.962294043093,2,9
+Kilimani,Maisonette,3,4,2437,"Fitted Kitchen, Borehole",27242176,2024-05-08,11178.57037340993,2,5
+Muthaiga,Bungalow,5,2,3554,"En-suite Bathroom, Security",89914962,2025-07-04,25299.651660101295,2,7
+Westlands,Apartment,3,2,4578,Servant Quarter,78160496,2024-10-06,17073.06596767147,1,10
+Karen,Townhouse,2,4,4342,"Gym, Servant Quarter",80995906,2024-02-26,18654.054813450024,2,2
+Kilimani,Townhouse,2,1,4832,"Gym, Fitted Kitchen, Parking",72956926,2024-10-24,15098.701572847682,3,10
+Westlands,Bungalow,5,1,1144,"Servant Quarter, Garden, Security",55812154,2024-04-04,48786.8479020979,3,4
+Upper Hill,Apartment,3,2,569,Balcony,5000000,2026-01-05,8787.346221441125,1,1
+Westlands,Apartment,3,3,4612,"Garden, Security",100000000,2026-02-15,21682.56721595837,2,2
+Kilimani,Apartment,4,1,1962,"Security, Balcony, En-suite Bathroom",14476835,2025-02-20,7378.611111111111,3,2
+Karen,Bungalow,1,1,1934,Parking,11197656,2024-08-17,5789.894519131334,1,8
+Kilimani,Maisonette,1,4,3478,En-suite Bathroom,21530679,2025-07-20,6190.534502587694,1,7
+Karen,Bungalow,5,3,4624,"Gym, Garden",100000000,2024-09-14,21626.29757785467,2,9
+Kilimani,Townhouse,4,1,4357,Garden,25166696,2025-04-04,5776.152398439293,1,4
+Karen,Bungalow,3,1,4890,"Parking, Gym",100000000,2025-11-24,20449.89775051125,2,11
+Lavington,House,3,2,1335,"Garden, Fitted Kitchen",40060936,2025-01-02,30008.191760299625,2,1
+Kilimani,Townhouse,4,4,3171,"Borehole, Parking",7898615,2025-09-25,2490.890886155787,2,9
+Lavington,Bungalow,1,3,4830,Security,13193797,2024-08-05,2731.6349896480333,1,8
+Kilimani,Bungalow,4,3,2591,Pool,100000000,2024-06-24,38595.13701273639,1,6
+Muthaiga,Townhouse,5,3,2444,"Balcony, En-suite Bathroom, Garden",35585758,2024-11-13,14560.45744680851,3,11
+Upper Hill,Townhouse,1,3,4339,"Parking, Gym",44188949,2024-02-29,10184.132058077897,2,2
+Ngong Road,Townhouse,3,1,918,"Borehole, Parking",11500565,2025-09-22,12527.848583877996,2,9
+Karen,House,3,4,1014,"Security, Pool, Balcony",24188178,2024-11-10,23854.21893491124,3,11
+Kilimani,Maisonette,4,3,2648,Balcony,92986756,2026-01-04,35115.84441087613,1,1
+Muthaiga,Townhouse,1,3,4225,"Parking, En-suite Bathroom, Borehole",43500209,2025-02-23,10295.907455621302,3,2
+Westlands,Maisonette,5,2,1712,"En-suite Bathroom, Gym, Fitted Kitchen",19382323,2025-05-06,11321.45035046729,3,5
+Westlands,Apartment,2,2,3464,"Pool, Gym",75845284,2025-08-29,21895.289838337183,2,8
+Kilimani,Apartment,1,1,4613,"Parking, Security, Servant Quarter",41040425,2025-12-19,8896.688705831346,3,12
+Runda,Townhouse,4,3,2648,Parking,30086250,2025-11-05,11361.876888217523,1,11
+Kilimani,Townhouse,2,3,4970,"Borehole, Fitted Kitchen",94646045,2025-03-26,19043.46981891348,2,3
+Lavington,House,1,3,3906,"Pool, Garden, Servant Quarter",26631580,2025-03-21,6818.120839733743,3,3
+Upper Hill,Maisonette,2,1,4974,"Pool, Balcony, Servant Quarter",37643236,2025-06-03,7568.0008041817455,3,6
+Karen,House,4,3,1532,"Balcony, Servant Quarter, Fitted Kitchen",33436826,2025-12-04,21825.6044386423,3,12
+Karen,Townhouse,3,4,3376,En-suite Bathroom,49666304,2025-09-04,14711.582938388625,1,9
+Westlands,House,4,1,1668,Servant Quarter,88597762,2024-08-23,53116.16426858513,1,8
+Lavington,Maisonette,2,4,2479,"Pool, Balcony, Fitted Kitchen",40430897,2025-08-18,16309.357402178297,3,8
+Karen,Maisonette,3,3,4701,"Pool, Balcony",85581896,2025-07-30,18205.040629653264,2,7
+Runda,House,4,4,2682,Fitted Kitchen,13583586,2024-11-20,5064.7225950782995,1,11
+Runda,Bungalow,5,1,1563,"Gym, Pool",64619408,2025-03-14,41343.19129878439,2,3
+Muthaiga,House,3,3,1600,Security,43269044,2024-12-11,27043.1525,1,12
+Westlands,House,2,3,2180,"Garden, En-suite Bathroom",36343878,2024-05-28,16671.50366972477,2,5
+Runda,Townhouse,2,3,2272,"Garden, Borehole, Parking",58705544,2025-01-14,25838.707746478874,3,1
+Westlands,Townhouse,3,4,2679,Servant Quarter,40832033,2025-12-07,15241.520343411721,1,12
+Lavington,Maisonette,1,2,3562,Parking,17554932,2025-05-04,4928.391914654689,1,5
+Lavington,Apartment,3,4,3938,"Borehole, Parking",63985927,2024-10-30,16248.330878618588,2,10
+Kileleshwa,Townhouse,2,1,4151,"En-suite Bathroom, Pool, Security",82976691,2025-04-08,19989.566610455313,3,4
+Kileleshwa,House,3,1,2977,"En-suite Bathroom, Garden, Balcony",58652776,2024-02-25,19701.973799126637,3,2
+Muthaiga,Apartment,4,3,1837,"Garden, Gym, Security",6361081,2024-12-09,3462.755035383778,3,12
+Lavington,Bungalow,4,3,1220,"Borehole, Fitted Kitchen",5000000,2024-12-17,4098.360655737705,2,12
+Muthaiga,Bungalow,3,4,1544,"Fitted Kitchen, Borehole, Parking",56242804,2024-10-22,36426.68652849741,3,10
+Muthaiga,Bungalow,4,1,4512,"Gym, Parking, Fitted Kitchen",100000000,2024-03-05,22163.120567375885,3,3
+Kileleshwa,Maisonette,4,1,520,"Fitted Kitchen, Borehole, Balcony",5035115,2024-07-21,9682.913461538461,3,7
+Westlands,Apartment,1,4,4365,Security,24143367,2025-06-15,5531.1264604810995,1,6
+Westlands,House,2,2,4504,Garden,8089804,2025-12-28,1796.1376554174067,1,12
+Muthaiga,House,5,2,2417,Servant Quarter,68304781,2024-08-06,28260.149358709143,1,8
+Upper Hill,Apartment,2,3,571,"Security, Servant Quarter",12547038,2025-11-08,21973.796847635727,2,11
+Muthaiga,Maisonette,1,4,841,"Garden, En-suite Bathroom, Fitted Kitchen",7613973,2024-11-15,9053.475624256836,3,11
+Karen,Maisonette,3,2,2753,Balcony,5764665,2024-06-28,2093.9575009081004,1,6
+Muthaiga,House,1,1,3761,"En-suite Bathroom, Servant Quarter, Parking",16606184,2025-03-09,4415.363998936453,3,3
+Kilimani,Apartment,3,2,1154,En-suite Bathroom,13691388,2024-06-15,11864.287694974004,1,6
+Karen,Bungalow,2,2,2237,"Borehole, Servant Quarter",5151122,2024-12-05,2302.691998211891,2,12
+Kilimani,Bungalow,5,2,1742,"Security, Borehole, Fitted Kitchen",47282667,2024-08-04,27142.747990815154,3,8
+Kilimani,House,2,3,4108,"Gym, Parking",16719956,2026-01-11,4070.0963972736126,2,1
+Gigiri,Townhouse,5,4,2799,"Garden, Balcony",100000000,2024-06-10,35727.045373347624,2,6
+Ngong Road,House,5,2,2849,"Gym, Borehole, Parking",21381034,2024-09-20,7504.750438750439,3,9
+Lavington,Apartment,2,2,1674,"Fitted Kitchen, Balcony, Security",21176250,2026-01-21,12650.089605734767,3,1
+Upper Hill,Maisonette,4,3,3304,"En-suite Bathroom, Gym, Balcony",14901564,2025-05-09,4510.158595641647,3,5
+Gigiri,House,3,3,1988,"En-suite Bathroom, Security",24559046,2024-03-15,12353.644869215292,2,3
+Kilimani,Maisonette,1,2,3074,"Servant Quarter, Pool, Fitted Kitchen",10831168,2024-04-23,3523.476903057905,3,4
+Westlands,House,3,4,2651,"En-suite Bathroom, Borehole, Pool",100000000,2024-04-22,37721.61448509996,3,4
+Upper Hill,Apartment,1,2,3877,"Garden, Parking, Gym",39582806,2024-10-09,10209.6481815837,3,10
+Runda,Maisonette,1,3,1079,Parking,5626728,2025-11-05,5214.761816496756,1,11
+Ngong Road,Apartment,4,1,1423,Fitted Kitchen,49781753,2025-07-10,34983.66338721012,1,7
+Gigiri,Townhouse,5,4,1904,"Garden, Parking, Pool",80908452,2024-06-16,42493.934873949576,3,6
+Westlands,Townhouse,3,2,2695,"Borehole, Parking",28731393,2024-03-13,10660.999257884972,2,3
+Upper Hill,Bungalow,3,3,2070,Borehole,17201629,2025-04-01,8309.965700483091,1,4
+Westlands,Apartment,1,3,3592,"Fitted Kitchen, Pool, Garden",22049702,2025-11-02,6138.55846325167,3,11
+Kilimani,Townhouse,5,2,2332,"Balcony, Servant Quarter, Gym",79398499,2024-11-02,34047.383790737564,3,11
+Runda,Townhouse,2,1,3210,"Security, Pool",17297335,2024-12-06,5388.577881619938,2,12
+Kileleshwa,Bungalow,2,1,1729,"Balcony, Gym",30829874,2024-10-01,17831.043377674956,2,10
+Lavington,Apartment,3,1,924,"Fitted Kitchen, En-suite Bathroom",8379826,2026-02-15,9069.075757575758,2,2
+Karen,Townhouse,2,4,4286,"Fitted Kitchen, Balcony, En-suite Bathroom",95060724,2025-10-14,22179.356976201587,3,10
+Kilimani,Apartment,4,2,2435,"Pool, Balcony, Servant Quarter",11028318,2025-11-22,4529.083367556468,3,11
+Kileleshwa,Maisonette,1,1,3977,"Servant Quarter, Security, Pool",43326925,2025-12-08,10894.373899924567,3,12
+Kilimani,House,4,1,2918,Security,13069127,2024-03-24,4478.796093214531,1,3
+Ngong Road,Apartment,1,1,2592,"Gym, Borehole",12511644,2026-02-05,4827.023148148148,2,2
+Runda,Maisonette,1,2,3927,"Security, Pool",28544333,2024-07-24,7268.737713267125,2,7
+Runda,Townhouse,2,1,835,"Servant Quarter, Parking, En-suite Bathroom",6223580,2024-09-26,7453.389221556886,3,9
+Upper Hill,Bungalow,4,3,3047,Fitted Kitchen,100000000,2025-02-10,32819.16639317361,1,2
+Lavington,Apartment,1,4,3562,"Pool, En-suite Bathroom, Fitted Kitchen",6488350,2025-09-20,1821.5468837731612,3,9
+Gigiri,Apartment,2,4,2514,"Gym, Balcony, Security",56734495,2024-05-18,22567.42044550517,3,5
+Kilimani,Maisonette,2,2,1003,"Gym, Borehole",13203028,2024-03-21,13163.53738783649,2,3
+Runda,Townhouse,2,3,4697,"Fitted Kitchen, Balcony",78746472,2024-07-27,16765.269746646794,2,7
+Runda,Townhouse,4,3,791,"Pool, Servant Quarter, Parking",32693921,2024-08-23,41332.390644753475,3,8
+Muthaiga,Apartment,5,4,3127,"Borehole, En-suite Bathroom, Security",96784554,2024-11-21,30951.24848097218,3,11
+Kilimani,Townhouse,1,4,3289,"Gym, Parking",27435515,2025-07-22,8341.597750076011,2,7
+Runda,Bungalow,5,4,1708,"Borehole, En-suite Bathroom",99035037,2024-02-21,57983.04274004684,2,2
+Karen,Apartment,1,2,1351,"Parking, Servant Quarter, En-suite Bathroom",10112390,2025-12-22,7485.114729829756,3,12
+Runda,Maisonette,4,4,3577,Garden,18804241,2024-03-22,5256.986580933743,1,3
+Muthaiga,Townhouse,2,3,1682,Security,29259069,2024-07-20,17395.40368608799,1,7
+Gigiri,Bungalow,2,2,609,Servant Quarter,5706897,2024-05-04,9370.931034482759,1,5
+Kilimani,House,1,4,729,Balcony,7564714,2026-01-06,10376.836762688614,1,1
+Upper Hill,Apartment,3,4,1446,"Borehole, Pool",30700321,2025-08-02,21231.20401106501,2,8
+Kileleshwa,Townhouse,3,4,4022,Garden,71671227,2025-05-12,17819.79786176032,1,5
+Lavington,Bungalow,5,3,4248,Gym,52055328,2025-07-29,12254.079096045198,1,7
+Upper Hill,Townhouse,3,4,3979,"En-suite Bathroom, Parking, Security",100000000,2026-02-05,25131.942699170646,3,2
+Runda,Townhouse,4,3,1683,En-suite Bathroom,27023039,2024-10-12,16056.469994058229,1,10
+Ngong Road,Apartment,5,2,1566,"Parking, Balcony, Gym",7468027,2026-01-28,4768.855044699872,3,1
+Westlands,House,2,4,3643,Pool,54829878,2025-01-10,15050.748833379082,1,1
+Gigiri,Bungalow,4,1,3504,"Pool, Parking",49874415,2024-06-13,14233.565924657534,2,6
+Karen,Townhouse,1,3,1112,"Fitted Kitchen, Borehole, Servant Quarter",11278280,2025-09-01,10142.338129496404,3,9
+Kilimani,Apartment,5,3,2751,"Balcony, Fitted Kitchen",100000000,2025-04-15,36350.41802980734,2,4
+Karen,Maisonette,5,2,2986,"Borehole, Servant Quarter, Parking",100000000,2025-05-17,33489.61821835231,3,5
+Kilimani,Apartment,5,3,1377,Servant Quarter,28697427,2025-10-03,20840.54248366013,1,10
+Karen,Bungalow,1,3,648,Pool,5336945,2024-03-31,8236.026234567902,1,3
+Ngong Road,House,3,2,4154,Fitted Kitchen,96102884,2024-08-11,23135.022628791525,1,8
+Ngong Road,House,5,2,2200,Garden,51306837,2025-01-25,23321.289545454547,1,1
+Kileleshwa,Townhouse,1,3,2132,"En-suite Bathroom, Security, Borehole",16796383,2024-04-29,7878.228424015009,3,4
+Upper Hill,Townhouse,4,4,4921,"Borehole, Balcony, Fitted Kitchen",100000000,2024-05-14,20321.0729526519,3,5
+Karen,Maisonette,1,3,3293,"Gym, Security",18216379,2025-01-01,5531.849073792894,2,1
+Upper Hill,House,3,2,537,"Balcony, Parking, Borehole",5000000,2024-08-20,9310.986964618249,3,8
+Kileleshwa,Maisonette,2,3,3823,"Gym, Security, En-suite Bathroom",38733434,2024-07-18,10131.685587235155,3,7
+Kilimani,House,5,4,1848,"Garden, Servant Quarter",30565000,2026-02-07,16539.502164502166,2,2
+Kileleshwa,Townhouse,3,1,3346,"Security, Parking, Pool",100000000,2025-03-08,29886.431560071727,3,3
+Ngong Road,Maisonette,5,3,958,"Servant Quarter, Garden, Pool",38366618,2025-09-13,40048.6617954071,3,9
+Muthaiga,Apartment,1,1,1562,Security,5000000,2024-08-25,3201.0243277848913,1,8
+Muthaiga,Apartment,1,4,4586,"Borehole, Servant Quarter",12735013,2026-01-14,2776.932621020497,2,1
+Upper Hill,Maisonette,3,1,2201,"Parking, Garden, En-suite Bathroom",48857117,2025-03-14,22197.69059518401,3,3
+Upper Hill,House,2,3,940,Fitted Kitchen,11029294,2025-11-12,11733.291489361702,1,11
+Kileleshwa,House,1,1,3823,"Parking, Fitted Kitchen",18535090,2025-03-19,4848.310227569971,2,3
+Gigiri,Townhouse,5,2,1068,"Pool, Servant Quarter",69064758,2024-05-06,64667.37640449438,2,5
+Upper Hill,Bungalow,4,4,617,Garden,5000000,2024-08-02,8103.727714748785,1,8
+Upper Hill,Maisonette,3,3,1426,Gym,5665951,2024-04-30,3973.317671809257,1,4
+Muthaiga,House,5,1,3752,"Parking, Security",100000000,2025-11-30,26652.452025586354,2,11
+Ngong Road,Bungalow,2,4,1380,"Fitted Kitchen, En-suite Bathroom, Security",9058846,2024-03-07,6564.38115942029,3,3
+Kilimani,Apartment,5,1,4966,En-suite Bathroom,100000000,2024-10-15,20136.931131695528,1,10
+Karen,Apartment,3,4,1680,"Borehole, Servant Quarter",16337848,2025-09-24,9724.909523809523,2,9
+Ngong Road,Bungalow,3,1,2363,"Fitted Kitchen, Servant Quarter",27700032,2025-04-06,11722.400338552687,2,4
+Runda,Maisonette,2,4,4077,Security,83867957,2024-02-23,20570.99754721609,1,2
+Upper Hill,Apartment,3,1,2287,Balcony,60381815,2025-07-22,26402.19282903367,1,7
+Karen,Maisonette,3,3,2190,Garden,55495730,2024-11-02,25340.51598173516,1,11
+Kileleshwa,House,3,2,4068,Security,38021359,2025-11-28,9346.450098328416,1,11
+Muthaiga,Maisonette,2,2,3875,"Balcony, Gym",84058223,2025-05-23,21692.44464516129,2,5
+Runda,Maisonette,3,2,3050,Pool,16430200,2025-12-23,5386.950819672131,1,12
+Ngong Road,Maisonette,5,3,4682,"Borehole, Garden, Pool",24272975,2024-08-06,5184.317599316531,3,8
+Kileleshwa,House,2,4,4053,"Fitted Kitchen, Servant Quarter",57277577,2024-05-01,14132.14335060449,2,5
+Kilimani,Bungalow,2,1,956,"Borehole, Pool",18726895,2025-08-30,19588.80230125523,2,8
+Lavington,Maisonette,2,1,3017,Garden,54278961,2024-08-19,17991.037785880013,1,8
+Gigiri,Maisonette,5,4,672,Fitted Kitchen,25557413,2025-12-31,38031.864583333336,1,12
+Westlands,Townhouse,3,1,4934,"Fitted Kitchen, En-suite Bathroom",63992863,2026-01-04,12969.773611674098,2,1
+Gigiri,Bungalow,3,3,2346,"Borehole, En-suite Bathroom, Servant Quarter",82477582,2025-09-28,35156.68456947996,3,9
+Muthaiga,Maisonette,3,3,4348,"Balcony, Garden",72936665,2025-06-15,16774.76195952162,2,6
+Muthaiga,House,5,4,569,"Gym, Security, Garden",35383056,2025-08-14,62184.632688927944,3,8
+Lavington,Bungalow,3,4,3451,Garden,62496808,2025-01-20,18109.76760359316,1,1
+Muthaiga,Bungalow,1,1,4944,"Balcony, Garden, Pool",53527771,2026-01-11,10826.814522653722,3,1
+Upper Hill,Townhouse,3,4,4579,Balcony,100000000,2025-06-02,21838.829438742083,1,6
+Runda,Bungalow,5,2,673,"Borehole, Parking",37397873,2025-08-09,55568.90490341753,2,8
+Gigiri,Apartment,5,3,3456,"Fitted Kitchen, Pool",33008788,2025-08-16,9551.153935185184,2,8
+Kileleshwa,House,4,3,4210,En-suite Bathroom,100000000,2024-09-09,23752.969121140144,1,9
+Westlands,Apartment,5,3,4621,"Parking, Security",100000000,2025-01-05,21640.337589266393,2,1
+Gigiri,Maisonette,3,1,940,"Borehole, En-suite Bathroom, Gym",9846975,2024-05-16,10475.505319148937,3,5
+Upper Hill,Bungalow,3,4,3274,Servant Quarter,54298389,2025-06-02,16584.724801466098,1,6
+Muthaiga,Apartment,4,4,4062,Pool,50030839,2025-12-26,12316.79935992122,1,12
+Ngong Road,Maisonette,4,4,4828,"Pool, Garden, Borehole",100000000,2025-12-24,20712.510356255178,3,12
+Karen,Bungalow,5,4,717,"Fitted Kitchen, Parking",6309811,2024-06-20,8800.294281729428,2,6
+Upper Hill,Apartment,4,4,2856,"Security, En-suite Bathroom",100000000,2025-09-02,35014.0056022409,2,9
+Upper Hill,House,3,2,2995,"En-suite Bathroom, Security, Gym",30473335,2025-09-12,10174.736227045076,3,9
+Muthaiga,House,5,2,789,"Balcony, Servant Quarter",5000000,2024-08-18,6337.135614702154,2,8
+Kileleshwa,Townhouse,5,1,3714,"Pool, En-suite Bathroom",29014246,2025-11-12,7812.128702207862,2,11
+Gigiri,Townhouse,5,4,4617,Garden,100000000,2024-05-31,21659.08598657137,1,5
+Lavington,Townhouse,4,1,4684,Parking,100000000,2025-08-21,21349.27412467976,1,8
+Ngong Road,Apartment,2,1,4047,Gym,55069715,2024-08-31,13607.540153199901,1,8
+Upper Hill,Apartment,5,1,712,Fitted Kitchen,38794606,2024-12-29,54486.80617977528,1,12
+Kilimani,Townhouse,1,3,1033,"Pool, Servant Quarter",5000000,2025-12-26,4840.27105517909,2,12
+Westlands,Bungalow,1,4,916,"Servant Quarter, Parking",5000000,2024-07-06,5458.515283842795,2,7
+Karen,Townhouse,5,3,3597,Garden,42622522,2025-01-26,11849.463997775925,1,1
+Runda,Townhouse,3,1,1894,"Balcony, Garden, Parking",18779540,2024-04-22,9915.279831045407,3,4
+Karen,Apartment,3,3,2327,Servant Quarter,47640710,2025-03-13,20473.016759776536,1,3
+Westlands,Townhouse,4,4,3994,"Pool, Balcony",61275333,2025-12-14,15341.846019028542,2,12
+Kilimani,Maisonette,4,2,2655,Security,100000000,2025-04-21,37664.78342749529,1,4
+Muthaiga,Apartment,3,1,1934,"En-suite Bathroom, Fitted Kitchen, Garden",50106923,2024-03-03,25908.440020682523,3,3
+Kileleshwa,Bungalow,1,1,4814,"Servant Quarter, Security, En-suite Bathroom",38373596,2025-11-01,7971.249688408808,3,11
+Upper Hill,Bungalow,2,4,3042,"Gym, Garden, Servant Quarter",63510923,2024-10-02,20878.015450361603,3,10
+Karen,Bungalow,2,3,2798,Servant Quarter,36513611,2025-11-03,13049.896711937097,1,11
+Kilimani,Townhouse,3,4,3838,"Balcony, Parking, En-suite Bathroom",100000000,2025-12-09,26055.237102657633,3,12
+Gigiri,Townhouse,2,3,3603,Balcony,25656923,2026-01-10,7120.988898140438,1,1
+Upper Hill,House,1,1,543,"Pool, Garden",5000000,2025-11-05,9208.103130755064,2,11
+Kileleshwa,House,4,2,4694,Fitted Kitchen,100000000,2024-06-23,21303.79207498935,1,6
+Runda,House,2,4,3811,Pool,13452625,2025-05-12,3529.946208344267,1,5
+Kileleshwa,Bungalow,4,4,3235,Garden,37513645,2025-01-20,11596.18083462133,1,1
+Kilimani,Maisonette,5,3,1181,Parking,51315999,2024-03-22,43451.3116003387,1,3
+Muthaiga,Bungalow,1,2,671,"Servant Quarter, Pool, Gym",5000000,2025-02-27,7451.564828614009,3,2
+Westlands,House,3,2,2559,"Pool, Servant Quarter, Balcony",33304493,2025-04-13,13014.651426338414,3,4
+Westlands,House,3,1,4463,"Parking, Borehole",96531977,2025-12-01,21629.392112928523,2,12
+Gigiri,House,1,1,3739,"Borehole, Security, Parking",35314751,2025-10-09,9444.972185076223,3,10
+Runda,House,1,2,4440,"Parking, Pool",35691344,2025-12-18,8038.590990990991,2,12
+Ngong Road,Maisonette,1,4,2138,"En-suite Bathroom, Borehole, Security",8359014,2025-07-30,3909.735266604303,3,7
+Karen,House,3,3,2622,Gym,29525748,2025-01-24,11260.773455377574,1,1
+Karen,Bungalow,3,3,4364,"Gym, Balcony, Parking",60228864,2024-06-29,13801.297891842347,3,6
+Kileleshwa,Bungalow,4,4,1618,"Gym, Fitted Kitchen",72146343,2025-04-13,44589.82880098888,2,4
+Kilimani,Apartment,1,2,1601,Garden,15721533,2024-03-01,9819.82073703935,1,3
+Lavington,Bungalow,4,3,4110,"Parking, Balcony, Gym",83320914,2024-04-03,20272.728467153283,3,4
+Kilimani,House,5,1,3548,"En-suite Bathroom, Fitted Kitchen",17192495,2025-02-11,4845.686302142052,2,2
+Lavington,Apartment,3,1,2894,Pool,51348594,2026-02-09,17743.12163096061,1,2
+Lavington,Bungalow,4,4,894,"Borehole, Security, Pool",23492905,2024-05-08,26278.417225950783,3,5
+Karen,Townhouse,1,2,4145,"Pool, Security",51362161,2024-09-08,12391.353679131484,2,9
+Lavington,House,5,3,1608,Servant Quarter,37074625,2024-12-26,23056.358830845773,1,12
+Lavington,Townhouse,2,4,4721,Pool,48847308,2025-01-16,10346.81381063334,1,1
+Westlands,House,3,3,2896,Fitted Kitchen,79765431,2024-12-08,27543.311809392264,1,12
+Runda,Townhouse,5,1,2763,"En-suite Bathroom, Pool",11792926,2025-11-12,4268.159971045964,2,11
+Ngong Road,House,5,4,4649,Balcony,100000000,2025-01-22,21510.002151000215,1,1
+Lavington,Maisonette,5,2,4629,Security,100000000,2024-05-26,21602.93799956794,1,5
+Lavington,Townhouse,5,3,2991,"Garden, En-suite Bathroom",100000000,2025-08-01,33433.63423604146,2,8
+Kileleshwa,Bungalow,3,2,4523,"Balcony, Garden, Security",100000000,2025-08-20,22109.219544550077,3,8
+Westlands,Apartment,2,4,2262,Pool,37657977,2025-04-23,16648.088859416446,1,4
+Gigiri,House,5,3,4425,Balcony,100000000,2024-03-15,22598.870056497177,1,3
+Karen,Townhouse,3,3,2599,"Servant Quarter, Parking, Pool",47055985,2025-05-26,18105.419392073876,3,5
+Karen,House,3,2,4227,"Security, Parking",25783595,2025-11-02,6099.738585285072,2,11
+Upper Hill,Bungalow,3,2,899,"Gym, Balcony",5857895,2025-01-03,6516.012235817575,2,1
+Gigiri,Townhouse,2,3,803,"Pool, Parking, Security",17519407,2025-01-20,21817.443337484434,3,1
+Kilimani,Townhouse,4,1,2359,"En-suite Bathroom, Security, Gym",13347828,2024-06-24,5658.256888512082,3,6
+Lavington,Maisonette,3,2,4479,"En-suite Bathroom, Balcony, Servant Quarter",49585900,2025-11-22,11070.752400089306,3,11
+Upper Hill,Apartment,2,1,4861,"Garden, Balcony",66227734,2024-03-13,13624.302406912158,2,3
+Westlands,Apartment,1,1,4827,"Parking, Borehole",53650274,2025-04-09,11114.620675367723,2,4
+Lavington,Apartment,2,4,4192,"En-suite Bathroom, Balcony, Gym",5000000,2025-12-17,1192.7480916030534,3,12
+Westlands,House,1,2,4646,"Servant Quarter, Borehole, Parking",15940299,2025-05-05,3430.97266465777,3,5
+Ngong Road,Apartment,4,3,4314,"Servant Quarter, Gym",63524994,2025-05-21,14725.311543810849,2,5
+Westlands,Townhouse,4,4,941,"Gym, Security, Servant Quarter",8519406,2025-04-03,9053.566418703507,3,4
+Karen,Townhouse,2,4,2066,"Servant Quarter, Security",15546938,2025-02-22,7525.1393998063895,2,2
+Upper Hill,Townhouse,2,1,1639,Parking,10038680,2025-11-14,6124.881025015253,1,11
+Karen,Townhouse,3,2,1520,"Balcony, En-suite Bathroom",6576966,2025-07-28,4326.9513157894735,2,7
+Kileleshwa,Bungalow,1,1,4830,Servant Quarter,37934255,2025-04-12,7853.883022774327,1,4
+Kileleshwa,Maisonette,1,2,530,Fitted Kitchen,5000000,2024-05-06,9433.962264150943,1,5
+Muthaiga,Bungalow,4,1,4769,"Parking, En-suite Bathroom, Fitted Kitchen",86406335,2024-05-25,18118.334032291885,3,5
+Upper Hill,Apartment,5,4,4330,"Servant Quarter, Pool",100000000,2024-05-30,23094.688221709006,2,5
+Ngong Road,Maisonette,3,4,3638,"Security, Servant Quarter, Gym",61864465,2024-06-10,17005.075590984055,3,6
+Westlands,Bungalow,3,4,3533,"Security, En-suite Bathroom, Gym",100000000,2025-06-15,28304.557033682424,3,6
+Ngong Road,Bungalow,4,4,2885,"Fitted Kitchen, Balcony",100000000,2025-08-20,34662.04506065858,2,8
+Muthaiga,Townhouse,3,1,903,Borehole,11599401,2024-12-18,12845.405315614618,1,12
+Muthaiga,Townhouse,5,4,4993,"Security, Garden, Pool",24823598,2025-02-15,4971.679951932706,3,2
+Kileleshwa,Apartment,4,2,3268,En-suite Bathroom,82571813,2025-11-11,25266.77264381885,1,11
+Muthaiga,Apartment,5,1,2006,"Garden, Security",94216619,2025-04-16,46967.407278165505,2,4
+Upper Hill,Bungalow,3,4,4384,Borehole,100000000,2024-12-26,22810.218978102188,1,12
+Westlands,House,1,1,1309,"En-suite Bathroom, Borehole, Parking",11855069,2024-11-07,9056.584415584415,3,11
+Kileleshwa,Maisonette,4,1,4090,Gym,100000000,2025-07-16,24449.877750611246,1,7
+Karen,Townhouse,1,4,4542,"Security, Gym, Borehole",32621602,2024-08-21,7182.210920299428,3,8
+Kileleshwa,Apartment,2,4,613,Parking,11702178,2024-08-31,19090.013050570964,1,8
+Westlands,Apartment,1,4,545,"Balcony, Pool, Garden",5530533,2025-02-08,10147.766972477064,3,2
+Kileleshwa,Townhouse,3,1,3894,Garden,39529827,2024-10-22,10151.470724191064,1,10
+Westlands,Bungalow,3,4,1184,Pool,5000000,2024-03-08,4222.972972972973,1,3
+Gigiri,Maisonette,5,1,3989,"Pool, En-suite Bathroom, Garden",100000000,2025-12-20,25068.939583855605,3,12
+Gigiri,Townhouse,2,2,2521,Gym,55800028,2024-05-28,22134.084886949622,1,5
+Kileleshwa,Bungalow,5,3,4024,Borehole,100000000,2025-03-10,24850.89463220676,1,3
+Upper Hill,Maisonette,4,3,4930,"En-suite Bathroom, Garden",100000000,2024-07-16,20283.97565922921,2,7
+Gigiri,House,3,3,2802,"Balcony, Fitted Kitchen",31447461,2025-10-26,11223.21948608137,2,10
+Westlands,Townhouse,4,3,2950,"Garden, Balcony",97441831,2024-12-05,33031.12915254237,2,12
+Kileleshwa,Apartment,5,1,3309,"Security, Parking, Servant Quarter",100000000,2024-12-07,30220.61045633122,3,12
+Ngong Road,Bungalow,5,4,1750,"En-suite Bathroom, Parking",13358934,2025-01-21,7633.676571428571,2,1
+Kilimani,Bungalow,2,1,1295,"Servant Quarter, En-suite Bathroom",25130688,2024-09-04,19405.93667953668,2,9
+Runda,House,3,3,1512,"Gym, Parking",15969668,2024-03-22,10561.949735449736,2,3
+Karen,Townhouse,4,4,3538,Garden,10456940,2025-02-09,2955.6076879592993,1,2
+Muthaiga,House,3,1,4754,"Borehole, Security",100000000,2025-09-26,21034.917963819942,2,9
+Karen,Bungalow,2,2,1975,"Pool, Garden, Servant Quarter",29577454,2024-12-07,14975.926075949366,3,12
+Kileleshwa,Bungalow,1,1,1640,Borehole,6383042,2025-08-15,3892.098780487805,1,8
+Kilimani,Maisonette,3,4,3607,"Pool, En-suite Bathroom, Parking",97503508,2024-04-09,27031.74604934849,3,4
+Kileleshwa,House,4,4,3445,"Pool, Servant Quarter",100000000,2024-03-16,29027.57619738752,2,3
+Muthaiga,Bungalow,1,3,986,"Fitted Kitchen, Servant Quarter, Borehole",6549357,2026-01-08,6642.349898580122,3,1
+Lavington,Apartment,1,4,2513,Balcony,5000000,2025-07-20,1989.6538002387585,1,7
+Kileleshwa,House,4,3,3122,"Fitted Kitchen, Security",79157187,2024-09-30,25354.640294682897,2,9
+Lavington,Townhouse,5,2,1911,"Borehole, Fitted Kitchen, En-suite Bathroom",16418413,2025-08-22,8591.529565672423,3,8
+Ngong Road,Apartment,1,3,3564,"Fitted Kitchen, Parking, Pool",33329146,2025-09-04,9351.612233445567,3,9
+Kileleshwa,House,1,2,2307,Balcony,5000000,2025-10-23,2167.316861725184,1,10
+Muthaiga,Apartment,1,3,2549,Balcony,13448358,2025-04-27,5275.934876422127,1,4
+Ngong Road,Maisonette,4,4,2600,Parking,100000000,2024-05-18,38461.53846153846,1,5
+Westlands,House,1,4,981,Garden,8587533,2025-06-09,8753.85626911315,1,6
+Upper Hill,House,3,2,687,"Balcony, Servant Quarter",15640174,2025-02-11,22765.901018922854,2,2
+Kilimani,Bungalow,2,3,2532,"Security, Parking, Pool",23637357,2025-04-29,9335.4490521327,3,4
+Gigiri,House,4,3,4503,"Pool, Garden, Servant Quarter",100000000,2025-10-09,22207.41727737064,3,10
+Gigiri,Townhouse,3,2,822,"Fitted Kitchen, Security, Garden",16737376,2025-03-07,20361.77128953771,3,3
+Kileleshwa,Townhouse,5,2,4078,"Security, Gym",100000000,2024-04-30,24521.824423737125,2,4
+Ngong Road,Apartment,2,3,4113,"Balcony, Servant Quarter",48690198,2024-09-25,11838.122538293217,2,9
+Gigiri,House,3,4,2310,Borehole,74732513,2025-12-20,32351.73722943723,1,12
+Lavington,House,1,4,4499,Garden,9833376,2024-11-12,2185.6803734163145,1,11
+Gigiri,Maisonette,5,1,2753,Garden,38137445,2025-03-13,13853.049400653832,1,3
+Kileleshwa,Townhouse,1,1,2450,Fitted Kitchen,9090676,2025-06-14,3710.48,1,6
+Ngong Road,Townhouse,1,1,4841,En-suite Bathroom,48989428,2024-05-15,10119.691799215037,1,5
+Kilimani,House,2,4,4988,En-suite Bathroom,100000000,2025-12-09,20048.115477145147,1,12
+Kilimani,Townhouse,3,3,3879,Borehole,22700437,2026-02-16,5852.136375354473,1,2
+Kilimani,Bungalow,2,3,2664,Security,62214302,2024-09-30,23353.716966966967,1,9
+Karen,Maisonette,2,3,2369,Garden,38714151,2025-03-11,16341.980160405234,1,3
+Upper Hill,Bungalow,5,1,4278,"En-suite Bathroom, Servant Quarter",51955717,2025-05-01,12144.861383824216,2,5
+Karen,House,3,3,3906,"Servant Quarter, En-suite Bathroom, Garden",14002550,2025-04-14,3584.8822324628777,3,4
+Kilimani,Townhouse,2,3,4082,"Security, Fitted Kitchen",86325836,2025-01-14,21147.926506614403,2,1
+Westlands,Apartment,3,4,1149,"En-suite Bathroom, Parking",29098350,2024-05-02,25324.934725848565,2,5
+Gigiri,Apartment,2,4,4081,"Garden, Security, Gym",69006382,2024-11-14,16909.184513599608,3,11
+Westlands,Townhouse,5,3,2420,Security,100000000,2024-08-07,41322.31404958678,1,8
